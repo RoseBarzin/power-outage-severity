@@ -1,0 +1,5 @@
+model,operating_threshold,predicted_positive_count,exact_match_primary_weather,exact_match_has_weather,tp,fp,fn,tn
+baseline_event_type_rule,0.7,65,True,True,55,10,20,296
+logistic_regression,0.4,65,True,True,55,10,20,296
+shallow_xgboost,0.35,65,True,True,55,10,20,296
+random_forest,0.35,65,True,True,55,10,20,296

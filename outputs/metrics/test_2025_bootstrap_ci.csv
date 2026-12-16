@@ -1,0 +1,9 @@
+comparison,kind,is_champion,point_estimate,ci_low_95,ci_high_95,n_boot_valid
+baseline_prevalence,model_2025_pr_auc,0,0.1969,0.1575,0.2388,2000
+baseline_event_type_rule,model_2025_pr_auc,0,0.7137,0.6094,0.8113,2000
+logistic_regression,model_2025_pr_auc,0,0.8137,0.734,0.8856,2000
+shallow_xgboost,model_2025_pr_auc,0,0.8026,0.7172,0.8801,2000
+random_forest,model_2025_pr_auc,1,0.8144,0.7305,0.892,2000
+random_forest_minus_baseline_event_type_rule,paired_diff_2025_pr_auc,0,0.1007,0.0529,0.1536,2000
+random_forest_minus_logistic_regression,paired_diff_2025_pr_auc,0,0.0007,-0.0366,0.0389,2000
+random_forest_minus_shallow_xgboost,paired_diff_2025_pr_auc,0,0.0118,-0.0046,0.0287,2000

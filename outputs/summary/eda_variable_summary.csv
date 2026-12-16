@@ -1,0 +1,7 @@
+metric,value
+raw_combined_rows,2556
+cleaned_combined_rows,2440
+numeric_variables_profiled,18
+categorical_variables_profiled,7
+monthly_timeseries_periods,71
+combined_excel_path,oe417_combined_2020_2025.xlsx

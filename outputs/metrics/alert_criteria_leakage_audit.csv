@@ -1,0 +1,3 @@
+dataset_scope,total_rows,rows_mentioning_50k,numeric_cust_among_mentions,unknown_cust_among_mentions,cust_ge_50k_count,pct_exceeding_50k_all_mentions,pct_exceeding_50k_numeric_mentions
+raw_2020_2025,2556,529,512,17,479,90.55,93.55
+cleaned_2020_2025,2440,510,493,17,461,90.39,93.51

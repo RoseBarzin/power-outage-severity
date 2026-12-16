@@ -1,0 +1,10 @@
+issue_or_step,count,pct_of_loaded,action
+raw_records_with_valid_header,2556,100.0,Loaded 2020-2025 DOE OE-417 workbooks (excluding footer lines)
+missing_start_date_dropped,32,1.25,Dropped August 2023 rows missing start_dt (13 major by impact)
+exact_duplicate_rows_removed,84,3.29,Dropped identical repeat filings keeping first record
+same_day_same_state_filings,562,21.99,Retained as separate utility filings & flagged for storm clustering
+extreme_customer_outliers_gt_20M,1,0.04,Flagged (e.g. 50M South Dakota typo); safe under binary >=50k threshold
+extreme_mw_outliers_gt_100k,2,0.08,Flagged (160k MW VA filings); safe under binary >=300 MW threshold
+negative_restoration_duration,1,0.04,Flagged (restoration excluded as post-event leaky anyway)
+nerc_region_imputed_from_state,996,38.97,Imputed missing 2024-2025 NERC Region from parsed US State
+final_cleaned_records,2440,95.46,Major positive count = 598 (24.5%)

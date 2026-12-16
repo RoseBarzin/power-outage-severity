@@ -1,0 +1,17 @@
+metric,value
+total_records,2556
+years_loaded,2020-2025
+unique_raw_event_types,201
+unique_raw_nerc_regions,31
+nerc_region_missing_total,1057
+cust_missing_or_unknown_total,764
+cust_unparseable_text_total,0
+mw_missing_or_unknown_total,1178
+mw_unparseable_text_total,0
+both_cust_and_mw_zero_total,816
+restoration_dt_missing_total,580
+negative_duration_total,1
+unique_alert_criteria_texts,108
+cust_gt_50k_count,533
+mw_gt_300_count,175
+dur_gt_24h_count,282

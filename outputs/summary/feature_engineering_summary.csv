@@ -1,0 +1,8 @@
+metric,value
+total_feature_rows,2440.0
+num_numeric_features,15.0
+num_categorical_features,6.0
+unique_storm_clusters_48h,311.0
+major_positive_total,598.0
+major_positive_pct,24.51
+leaky_columns_blocked,9.0

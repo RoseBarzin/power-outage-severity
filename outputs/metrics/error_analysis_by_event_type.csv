@@ -1,0 +1,9 @@
+primary_event_type,n_incidents,actual_major,actual_major_pct,mean_pred_prob_pct,pr_auc,precision,recall,tp,fp,fn,tn
+other_unknown,98,8,8.2,4.3,0.135,0.0,0.0,0,0,8,90
+physical_vandalism,97,5,5.2,4.1,0.1699,0.0,0.0,0,0,5,92
+weather,65,55,84.6,73.6,0.9436,0.8462,1.0,55,10,0,0
+transmission,58,4,6.9,5.7,0.3859,0.0,0.0,0,0,4,54
+cyber,38,1,2.6,4.4,0.0909,0.0,0.0,0,0,1,37
+suspicious_activity,19,0,0.0,4.3,,0.0,0.0,0,0,0,19
+generation_fuel,5,2,40.0,8.5,0.5833,0.0,0.0,0,0,2,3
+system_ops,1,0,0.0,4.9,,0.0,0.0,0,0,0,1

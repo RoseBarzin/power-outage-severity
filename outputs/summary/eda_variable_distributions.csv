@@ -1,0 +1,19 @@
+variable,count_total,count_valid,missing_count,missing_pct,zero_count,min,p25,median,mean,p75,p95,max,std,skewness,notes
+cust_num (raw numeric),2440,1717,723,29.63,999,0.0,0.0,0.0,79758.643,60000.0,205724.0,50000000.0,1214121.3518,40.5645,"Includes 50,000,000 SD typo; Unknown/blank kept NaN"
+mw_num (raw numeric),2440,1319,1121,45.94,801,0.0,0.0,0.0,551.3911,90.0,1000.0,160000.0,6421.7788,23.4359,"Includes two 160,000 MW VA typos; Unknown/blank kept NaN"
+duration_hours (post-event),2440,1886,554,22.7,22,-0.0167,0.4,1.7,13.0679,8.9167,65.8167,1464.0,44.5848,19.7296,Includes one -0.017h AZ typo; excluded from X (leaky)
+day_of_week,2440,2440,0,0.0,385,0.0,1.0,2.0,2.5943,4.0,6.0,6.0,1.8893,0.286,Report-time (t0) model feature
+is_weekend,2440,2440,0,0.0,1975,0.0,0.0,0.0,0.1906,0.0,1.0,1.0,0.3928,1.5766,Report-time (t0) model feature
+is_us_holiday,2440,2440,0,0.0,2316,0.0,0.0,0.0,0.0508,0.0,1.0,1.0,0.2197,4.0929,Report-time (t0) model feature
+num_event_types,2440,2440,0,0.0,0,1.0,1.0,1.0,1.1176,1.0,2.0,4.0,0.3396,2.8692,Report-time (t0) model feature
+has_weather,2440,2440,0,0.0,1762,0.0,0.0,0.0,0.2779,1.0,1.0,1.0,0.448,0.9924,Report-time (t0) model feature
+has_transmission,2440,2440,0,0.0,2168,0.0,0.0,0.0,0.1115,0.0,1.0,1.0,0.3148,2.4705,Report-time (t0) model feature
+has_system_ops,2440,2440,0,0.0,2177,0.0,0.0,0.0,0.1078,0.0,1.0,1.0,0.3102,2.5311,Report-time (t0) model feature
+has_generation_fuel,2440,2440,0,0.0,2251,0.0,0.0,0.0,0.0775,0.0,1.0,1.0,0.2674,3.1633,Report-time (t0) model feature
+has_physical_vandalism,2440,2440,0,0.0,1862,0.0,0.0,0.0,0.2369,0.0,1.0,1.0,0.4253,1.2384,Report-time (t0) model feature
+has_suspicious_activity,2440,2440,0,0.0,2072,0.0,0.0,0.0,0.1508,0.0,1.0,1.0,0.3579,1.9526,Report-time (t0) model feature
+has_cyber,2440,2440,0,0.0,2323,0.0,0.0,0.0,0.048,0.0,0.0,1.0,0.2137,4.234,Report-time (t0) model feature
+num_states,2440,2440,0,0.0,1,0.0,1.0,1.0,1.2832,1.0,3.0,10.0,0.914,4.2036,Report-time (t0) model feature
+is_multi_state,2440,2440,0,0.0,2103,0.0,0.0,0.0,0.1381,0.0,1.0,1.0,0.3451,2.0991,Report-time (t0) model feature
+is_puerto_rico,2440,2440,0,0.0,2249,0.0,0.0,0.0,0.0783,0.0,1.0,1.0,0.2687,3.142,Report-time (t0) model feature
+has_county_detail,2440,2440,0,0.0,942,0.0,0.0,1.0,0.6139,1.0,1.0,1.0,0.4869,-0.4683,Report-time (t0) model feature

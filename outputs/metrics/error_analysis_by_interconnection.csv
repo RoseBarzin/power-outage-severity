@@ -1,0 +1,5 @@
+interconnection,n_incidents,actual_major,actual_major_pct,mean_pred_prob_pct,pr_auc,precision,recall,tp,fp,fn,tn
+Eastern,177,52,29.4,23.8,0.8723,0.8542,0.7885,41,7,11,118
+Western,101,17,16.8,11.6,0.6397,0.8182,0.5294,9,2,8,82
+Island_PR,73,1,1.4,4.9,0.0244,0.0,0.0,0,0,1,72
+ERCOT,30,5,16.7,16.4,1.0,0.8333,1.0,5,1,0,24

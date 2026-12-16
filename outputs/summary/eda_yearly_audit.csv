@@ -1,0 +1,7 @@
+year,filename,header_row_idx,row_count,col_count,has_nerc_region,raw_columns
+2020,2020_Annual_Summary.xls,1,383,11,True,Month | Date Event Began | Time Event Began | Date of Restoration | Time of Restoration | Area Affected | NERC Region | Alert Criteria | Event Type | Demand Loss (MW) | Number of Customers Affected
+2021,2021_Annual_Summary.xls,1,387,11,True,Month | Date Event Began | Time Event Began | Date of Restoration | Time of Restoration | Area Affected | NERC Region | Alert Criteria | Event Type | Demand Loss (MW) | Number of Customers Affected
+2022,2022_Annual_Summary.xls,1,390,11,True,Month | Date Event Began | Time Event Began | Date of Restoration | Time of Restoration | Area Affected | NERC Region | Alert Criteria | Event Type | Demand Loss (MW) | Number of Customers Affected
+2023,2023_Annual_Summary.xls,1,348,11,True,Event Month | Date Event Began | Time Event Began | Date of Restoration | Time of Restoration | Area Affected | NERC Region | Alert Criteria | Event Type | Demand Loss (MW) | Number of Customers Affected
+2024,2024_Annual_Summary.xlsx,4,622,10,False,Event Month | Date Began | Time Began | Date Restored | Time Restored | Area Affected | Alert Criteria | Event Type | Demand Loss (MW) | Customers Affected
+2025,2025_Annual_Summary.xlsx,4,426,10,False,Event Month | Date Began | Time Began | Date Restored | Time Restored | Area Affected | Alert Criteria | Event Type | Demand Loss (MW) | Customers Affected

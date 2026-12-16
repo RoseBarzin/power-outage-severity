@@ -1,0 +1,10 @@
+feature_variant,model,num_raw_features,cv_fold_pr_auc_mean,cv_fold_pr_auc_std,cv_fold_roc_auc_mean,cv_fold_brier_mean
+season_and_time_of_day,logistic_regression,21,0.7854,0.0453,0.9116,0.0878
+season_and_time_of_day,random_forest,21,0.8059,0.066,0.9215,0.0921
+season_and_time_of_day,shallow_xgboost,21,0.7996,0.0531,0.9167,0.0874
+raw_plus_cyclical_sincos,logistic_regression,26,0.768,0.0494,0.9104,0.0884
+raw_plus_cyclical_sincos,random_forest,26,0.7966,0.0499,0.917,0.0921
+raw_plus_cyclical_sincos,shallow_xgboost,26,0.7882,0.0582,0.913,0.0886
+season_only_no_tod,logistic_regression,20,0.7818,0.0503,0.9111,0.0881
+season_only_no_tod,random_forest,20,0.8058,0.0619,0.922,0.0917
+season_only_no_tod,shallow_xgboost,20,0.7962,0.0604,0.9154,0.0876

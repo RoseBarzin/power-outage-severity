@@ -1,0 +1,426 @@
+project:
+  name: power_outage_severity
+  version: "0.3.0"
+  random_seed: 42
+
+paths:
+  raw_data_dir: inputs/doe_oe417
+  outputs_dir: outputs
+  summary_dir: outputs/summary
+  metrics_dir: outputs/metrics
+  predictions_dir: outputs/predictions
+  plots_dir: outputs/plots
+  logs_dir: logs
+  model_dir: model
+  docs_dir: docs
+  tests_dir: tests
+
+logging:
+  filename: pipeline.log
+  level: INFO
+  max_bytes: 5242880
+  backup_count: 3
+
+data_ingestion:
+  base_url: "https://doe417.pnnl.gov/summaries"
+  years: [2020, 2021, 2022, 2023, 2024, 2025]
+  xlsx_start_year: 2024
+  timeout_seconds: 30
+  user_agent: "Mozilla/5.0"
+
+eda:
+  header_row_search_limit: 10
+  header_anchor_keywords:
+    - "event type"
+    - "alert criteria"
+    - "area affected"
+  column_aliases:
+    "Month": "event_month"
+    "Event Month": "event_month"
+    "Date Event Began": "date_began"
+    "Date Began": "date_began"
+    "Time Event Began": "time_began"
+    "Time Began": "time_began"
+    "Date of Restoration": "date_restored"
+    "Date Restored": "date_restored"
+    "Time of Restoration": "time_restored"
+    "Time Restored": "time_restored"
+    "Area Affected": "area_affected"
+    "NERC Region": "nerc_region"
+    "Alert Criteria": "alert_criteria"
+    "Event Type": "event_type"
+    "Demand Loss (MW)": "demand_loss_mw"
+    "Number of Customers Affected": "customers_affected"
+    "Customers Affected": "customers_affected"
+  unknown_tokens:
+    - ""
+    - "nan"
+    - "none"
+    - "unknown"
+    - "unk"
+    - "n/a"
+    - "na"
+    - "-"
+    - "--"
+    - "ongoing"
+    - "tbd"
+  output_summary_file: eda_summary.csv
+  yearly_audit_file: eda_yearly_audit.csv
+  categorical_audit_file: eda_categorical_audit.csv
+  zero_and_missing_file: eda_zero_missing_audit.csv
+  leakage_scan_file: eda_text_leakage_scan.csv
+  combined_excel_file: oe417_combined_2020_2025.xlsx
+  variable_stats_file: eda_variable_distributions.csv
+  categorical_dist_file: eda_categorical_distributions.csv
+  eda_summary_file: eda_variable_summary.csv
+  leakage_scan_keywords:
+    - restored
+    - restoration
+    - returned to service
+    - normal operations
+    - resolved
+    - total customers
+    - peak customers
+    - final report
+    - update
+    - duration
+    - hours later
+    - ended
+
+cleaning:
+  cleaned_dataset_file: oe417_cleaned_dataset.csv
+  cleaning_summary_file: data_cleaning_summary.csv
+  nerc_accuracy_file: nerc_mapping_accuracy.csv
+  max_plausible_customers: 20000000
+  max_plausible_mw: 100000
+  exact_duplicate_subset:
+    - start_dt_iso
+    - area_affected_norm
+    - event_type_raw_norm
+    - cust_num
+    - mw_num
+  near_duplicate_subset:
+    - start_date_iso
+    - primary_state
+  nerc_canonical_aliases:
+    "SPP RE": "MRO"
+    "RE": "TRE"
+    "Texas RE": "TRE"
+    "MPCC": "NPCC"
+    "RFC": "RF"
+  state_to_nerc:
+    "Alabama": "SERC"
+    "Alaska": "NON_CONUS"
+    "Arizona": "WECC"
+    "Arkansas": "SERC"
+    "California": "WECC"
+    "Colorado": "WECC"
+    "Connecticut": "NPCC"
+    "Delaware": "RF"
+    "District of Columbia": "RF"
+    "Florida": "SERC"
+    "Georgia": "SERC"
+    "Hawaii": "NON_CONUS"
+    "Idaho": "WECC"
+    "Illinois": "SERC"
+    "Indiana": "RF"
+    "Iowa": "MRO"
+    "Kansas": "MRO"
+    "Kentucky": "SERC"
+    "Louisiana": "SERC"
+    "Maine": "NPCC"
+    "Maryland": "RF"
+    "Massachusetts": "NPCC"
+    "Michigan": "RF"
+    "Minnesota": "MRO"
+    "Mississippi": "SERC"
+    "Missouri": "SERC"
+    "Montana": "WECC"
+    "Nebraska": "MRO"
+    "Nevada": "WECC"
+    "New Hampshire": "NPCC"
+    "New Jersey": "RF"
+    "New Mexico": "WECC"
+    "New York": "NPCC"
+    "North Carolina": "SERC"
+    "North Dakota": "MRO"
+    "Ohio": "RF"
+    "Oklahoma": "MRO"
+    "Oregon": "WECC"
+    "Pennsylvania": "RF"
+    "Puerto Rico": "PR"
+    "Rhode Island": "NPCC"
+    "South Carolina": "SERC"
+    "South Dakota": "MRO"
+    "Tennessee": "SERC"
+    "Texas": "TRE"
+    "Utah": "WECC"
+    "Vermont": "NPCC"
+    "Virginia": "SERC"
+    "Washington": "WECC"
+    "West Virginia": "RF"
+    "Wisconsin": "MRO"
+    "Wyoming": "WECC"
+  nerc_to_interconnection:
+    "WECC": "Western"
+    "TRE": "ERCOT"
+    "SERC": "Eastern"
+    "RF": "Eastern"
+    "NPCC": "Eastern"
+    "MRO": "Eastern"
+    "SPP RE": "Eastern"
+    "FRCC": "Eastern"
+    "PR": "Island_PR"
+    "NON_CONUS": "Non_Contiguous"
+    "MULTI": "Multi_Region"
+    "UNKNOWN": "Unknown"
+  utility_area_aliases:
+    "western ny": "New York"
+    "iso new england": "Massachusetts"
+    "luma energy": "Puerto Rico"
+    "austin energy": "Texas"
+    "oncor electric delivery": "Texas"
+    "tampa electric": "Florida"
+    "seminole electric": "Florida"
+    "consumers energy": "Michigan"
+    "first energy": "Ohio"
+    "american electric power": "Ohio"
+    "genon energy": "Pennsylvania"
+    "orsted americas": "North Carolina"
+    "wec energy": "Wisconsin"
+    "otter tail power": "Minnesota"
+    "bonneville power": "Washington"
+    "pacificorp": "Oregon"
+    "pacific gas": "California"
+    "nv energy": "Nevada"
+    "apex generating": "Nevada"
+    "tucson electric": "Arizona"
+    "western area power administration": "North Dakota"
+  event_type_patterns:
+    weather:
+      - "weather"
+      - "natural disaster"
+    transmission:
+      - "transmission"
+      - "transmisison"
+      - "substation"
+      - "switchyard"
+      - "distribution"
+    system_ops:
+      - "system operations"
+      - "operator action"
+      - "islanding"
+    generation_fuel:
+      - "fuel supply"
+      - "generator"
+      - "generation inadequacy"
+    physical_vandalism:
+      - "physical attack"
+      - "vandalism"
+      - "sabotage"
+      - "theft"
+      - "arson"
+      - "ballistic"
+      - "explosive"
+      - "trespassing"
+    suspicious_activity:
+      - "suspicious"
+      - "surveillance"
+      - "aircraft"
+      - "unmanned aerial"
+    cyber:
+      - "cyber"
+      - "information technology"
+      - "operational technology"
+  primary_event_priority:
+    - "weather"
+    - "transmission"
+    - "system_ops"
+    - "generation_fuel"
+    - "physical_vandalism"
+    - "cyber"
+    - "suspicious_activity"
+
+target:
+  target_col: "is_major_incident"
+  major_customers_threshold: 50000
+  major_demand_mw_threshold: 300
+
+features:
+  feature_matrix_file: oe417_feature_matrix.csv
+  feature_summary_file: feature_engineering_summary.csv
+  storm_cluster_gap_hours: 48
+  time_of_day_bins:
+    - name: "night"
+      start_hour: 0
+      end_hour: 6
+    - name: "morning"
+      start_hour: 6
+      end_hour: 12
+    - name: "afternoon"
+      start_hour: 12
+      end_hour: 18
+    - name: "evening"
+      start_hour: 18
+      end_hour: 24
+  numeric_features:
+    - day_of_week
+    - is_weekend
+    - is_us_holiday
+    - num_event_types
+    - has_weather
+    - has_transmission
+    - has_system_ops
+    - has_generation_fuel
+    - has_physical_vandalism
+    - has_suspicious_activity
+    - has_cyber
+    - num_states
+    - is_multi_state
+    - is_puerto_rico
+    - has_county_detail
+  categorical_features:
+    - primary_event_type
+    - primary_nerc_region
+    - interconnection
+    - season
+    - time_of_day
+    - area_entity_type
+  forbidden_leaky_columns:
+    - date_restored
+    - time_restored
+    - end_dt
+    - duration_hours
+    - customers_affected
+    - cust_num
+    - demand_loss_mw
+    - mw_num
+    - alert_criteria
+
+validation:
+  numeric_bounds:
+    day_of_week: [0, 6]
+    is_weekend: [0, 1]
+    is_us_holiday: [0, 1]
+    num_event_types: [1, 10]
+    num_states: [0, 60]
+    is_multi_state: [0, 1]
+    is_puerto_rico: [0, 1]
+    has_county_detail: [0, 1]
+  allowed_categories:
+    primary_event_type:
+      - "weather"
+      - "transmission"
+      - "system_ops"
+      - "generation_fuel"
+      - "physical_vandalism"
+      - "cyber"
+      - "suspicious_activity"
+      - "other_unknown"
+    interconnection:
+      - "Eastern"
+      - "Western"
+      - "ERCOT"
+      - "Island_PR"
+      - "Non_Contiguous"
+      - "Multi_Region"
+      - "Unknown"
+    season:
+      - "winter"
+      - "spring"
+      - "summer"
+      - "fall"
+    time_of_day:
+      - "night"
+      - "morning"
+      - "afternoon"
+      - "evening"
+    area_entity_type:
+      - "county_specified"
+      - "statewide_or_region"
+      - "utility_or_rto"
+
+split:
+  train_years: [2020, 2021, 2022, 2023, 2024]
+  test_year: 2025
+  cv_val_years: [2022, 2023, 2024]
+  cluster_cv_folds: 5
+  group_col: "storm_cluster_id"
+
+modeling:
+  champion_selection_metric: "pr_auc"
+  event_rule_smoothing_alpha: 5.0
+  logistic_regression:
+    c_grid: [0.05, 0.1, 0.25, 0.5, 1.0, 2.0]
+    max_iter: 30
+    tol: 1.0e-8
+    platt_c: 10.0
+  random_forest:
+    objective: "binary:logistic"
+    learning_rate: 1.0
+    num_parallel_tree: 250
+    max_depth: 6
+    subsample: 0.8
+    colsample_bynode: 0.7
+    min_child_weight: 5
+    reg_lambda: 1.0
+    nthread: 1
+    num_boost_round: 1
+    platt_c: 10.0
+  shallow_xgboost:
+    objective: "binary:logistic"
+    learning_rate: 0.05
+    max_depth: 3
+    subsample: 0.8
+    colsample_bytree: 0.8
+    min_child_weight: 5
+    reg_lambda: 5.0
+    reg_alpha: 0.5
+    nthread: 1
+    num_boost_round: 120
+    platt_c: 10.0
+
+evaluation:
+  fixed_precision_targets: [0.65, 0.70, 0.75]
+  operating_precision_target: 0.70
+  threshold_grid: [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70]
+  calibration_bins: 8
+  default_threshold: 0.50
+  n_bootstrap: 2000
+  bootstrap_ci_alpha: 0.05
+  alert_50k_keyword: "50,000"
+  alert_300mw_keyword: "300"
+  alert_load_keywords:
+    - "100 megawatt"
+    - "firm load"
+  bootstrap_ci_file: test_2025_bootstrap_ci.csv
+  alert_audit_file: alert_criteria_leakage_audit.csv
+  unknown_audit_file: unknown_assumption_audit.csv
+  weather_equiv_file: weather_rule_equivalence_2025.csv
+  ablation_file: time_feature_ablation_2020_2024.csv
+  unknown_sensitivity_file: unknown_label_sensitivity.csv
+  cv_comparison_file: cv_model_comparison.csv
+  temporal_val_file: temporal_val_comparison.csv
+  test_metrics_file: test_2025_metrics.csv
+  test_predictions_file: test_2025_predictions.csv
+  error_event_type_file: error_analysis_by_event_type.csv
+  error_nerc_file: error_analysis_by_nerc_region.csv
+  error_interconnection_file: error_analysis_by_interconnection.csv
+  modeling_summary_file: modeling_summary.csv
+
+mlops:
+  model_artifact_template: "outage_severity_{model_name}_v{version}_{run_id}.joblib"
+  champion_artifact_file: "outage_severity_champion.joblib"
+  run_registry_file: "run_registry.csv"
+  reproducibility_atol: 1.0e-6
+
+plotting:
+  dpi: 150
+  eda_boxplots_plot: "eda_numeric_boxplots.png"
+  eda_distributions_plot: "eda_variable_distributions.png"
+  eda_timeseries_plot: "eda_monthly_timeseries_2020_2025.png"
+  pr_curve_plot: "test_2025_pr_curves.png"
+  calibration_plot: "test_2025_calibration.png"
+  yearly_drift_plot: "yearly_volume_and_major_rate.png"
+  error_analysis_plot: "test_2025_error_by_event_and_interconnection.png"
+  feature_effects_plot: "feature_effects_and_importance.png"

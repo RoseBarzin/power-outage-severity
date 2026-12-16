@@ -1,0 +1,2 @@
+run_id,timestamp_utc,version,random_seed,train_rows,test_rows,num_features,champion_model,logreg_c,operating_threshold,cv_oof_pr_auc,cv_oof_brier,test_2025_pr_auc,test_2025_roc_auc,test_2025_brier,test_2025_recall_at_p70,artifact_path
+run_20261216_175840_3730ac,2026-12-16T17:58:40.613219+00:00,0.3.0,42,2059,381,21,random_forest,0.25,0.35,0.7661,0.0916,0.8145,0.8922,0.0705,0.7867,model/outage_severity_random_forest_v0.3.0_run_20261216_175840_3730ac.joblib

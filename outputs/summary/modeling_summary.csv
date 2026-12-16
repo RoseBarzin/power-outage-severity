@@ -1,0 +1,13 @@
+metric,value
+dev_rows_2020_2024,2059
+test_rows_2025,381
+champion_model,random_forest
+operating_threshold,0.35
+cv_oof_pr_auc,0.7661
+cv_oof_roc_auc,0.9139
+cv_oof_brier,0.0916
+test_2025_pr_auc,0.8145
+test_2025_roc_auc,0.8922
+test_2025_brier,0.0705
+test_2025_precision,0.8462
+test_2025_recall,0.7333

@@ -1,0 +1,234 @@
+column,raw_value,count
+event_type,Severe Weather,408
+event_type,Vandalism,258
+event_type,System Operations,256
+event_type,Suspicious Activity,153
+event_type,Weather or natural disaster,152
+event_type,Transmission Interruption,120
+event_type,Unknown,75
+event_type,Other,66
+event_type,Other; Additional Information/Comments (limit 250 characters):,58
+event_type,Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.; Additional Information/Comments (limit 250 characters):,47
+event_type,- Weather or natural disaster,43
+event_type,Generator loss or failure,39
+event_type,Weather or natural disaster; Additional Information/Comments (limit 250 characters):,36
+event_type,Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.,36
+event_type,Additional Information/Comments (limit 250 characters):,36
+event_type,Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS),31
+event_type,Suspicious activity,30
+event_type,- Other,28
+event_type,Actual Physical Attack,28
+event_type,- Suspicious activity,24
+event_type,Actual Physical Attack/Vandalism,24
+event_type,Severe Weather/Transmission Interruption,23
+event_type,Fuel Supply Deficiency,23
+event_type,Cyber Event,22
+event_type,Threat of physical attack; Suspicious activity;   - Other,20
+event_type,- Vandalism,19
+event_type,Physical attack; Cyber event (information technology); Cyber event (operational technology),17
+event_type,Theft,17
+event_type,Vandalism; Theft,16
+event_type,Physical attack,16
+event_type,Cyber event (operational technology),14
+event_type,Cyber event;   - Information Technology;   - Operational Technology,14
+event_type,Physical Attack; Vandalism; Suspicious activity;   - Other,14
+event_type,Cyber event;   - Operational Technology,11
+event_type,Physical Attack;   - Ballistic; Vandalism; Suspicious activity;   - Other,9
+event_type,- Generator loss or failure,9
+event_type,- Unknown,9
+event_type,Operator action(s),8
+event_type,- Vandalism - Theft,8
+event_type,Generator loss or failure; Other,8
+event_type,Severe Weather/Distribution Interruption,7
+event_type,Transmission equipment failure (not including substation or switchyard),7
+event_type,Physical Attack; Threat of physical attack; Vandalism; Suspicious activity;   - Other,7
+event_type,Unknown; Additional Information/Comments (limit 250 characters):,7
+event_type,Physical Attack; Vandalism; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,7
+event_type,Fuel supply emergency,7
+event_type,- Vandalism - Theft,6
+event_type,- Transmission equipment failure,6
+event_type,Severe Weather/Transmisison Interruption,6
+event_type,Cyber event;   - Operational Technology; Additional Information/Comments (limit 250 characters):,6
+event_type,Suspicious activity;   - Trespassing or non-destructive intrusion,6
+event_type,Physical Attack,6
+event_type,Cyber event (information technology); Cyber event (operational technology),5
+event_type,Failure at high voltage substation or switchyard,5
+event_type,Transmission equipment failure,5
+event_type,Weather or natural disaster; Other; Additional Information/Comments (limit 250 characters):,5
+event_type,Suspicious activity; Cyber event;   - Operational Technology,5
+event_type,Generation Inadequacy,5
+event_type,Weather or natural disaster; Other,5
+event_type,Cyber event (information technology),5
+event_type,Vandalism; Theft; Suspicious activity,5
+event_type,Natural Disaster,5
+event_type,Vandalism; Suspicious activity;   - Other,4
+event_type,Failure at high voltage substation or switchyard; Additional Information/Comments (limit 250 characters):,4
+event_type,"Fuel supply emergencies, interruption, or deficiency; Additional Information/Comments (limit 250 characters):",4
+event_type,Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,4
+event_type,Sabotage,4
+event_type,Physical Attack; Additional Information/Comments (limit 250 characters):,3
+event_type,Physical Attack;   - Ballistic,3
+event_type,Fuel supply emergency; Generator loss or failure,3
+event_type,- Physical attack - Vandalism - Suspicious activity,3
+event_type,- Theft,3
+event_type,- Vandalism - Suspicious activity,3
+event_type,Threat of physical attack; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,3
+event_type,Physical attack; Suspicious activity; Cyber event (operational technology),3
+event_type,Vandalism; Theft; Additional Information/Comments (limit 250 characters):,3
+event_type,Physical Attack;   - Ballistic; Additional Information/Comments (limit 250 characters):,2
+event_type,Suspicious activity;   - Trespassing or non-destructive intrusion; Additional Information/Comments (limit 250 characters):,2
+event_type,Physical Attack; Vandalism; Theft; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,2
+event_type,Vandalism; Additional Information/Comments (limit 250 characters):,2
+event_type,Suspicious activity; Cyber event;   - Information Technology;   - Operational Technology,2
+event_type,"Fuel supply emergencies, interruption, or deficiency",2
+event_type,Suspicious activity; Cyber event (information technology); Cyber event (operational technology),2
+event_type,Threat of physical attack,2
+event_type,Vandalism; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,2
+event_type,Physical attack; Cyber event (operational technology),2
+event_type,Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS);   - Trespassing or non-destructive intrusion;   - Surveillance,2
+event_type,Physical Attack;   - Ballistic; Vandalism; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,2
+event_type,Theft; Additional Information/Comments (limit 250 characters):,2
+event_type,- Threat of physical attack,2
+event_type,- Failure at high voltage substation or switchyard,2
+event_type,Potential Physical Attack,2
+event_type,- Failure at high voltage substation or switchyard - Other,2
+event_type,- Failure at high voltage substation or switchyard - Weather or natural disaster,2
+event_type,- Physical attack - Vandalism - Other,2
+event_type,- Unknown - Failure at high voltage substation or switchyard,2
+event_type,- Physical attack - Vandalism - Suspicious activity,2
+event_type,- Vandalism - Theft - Suspicious activity,2
+event_type,- Physical attack - Vandalism,2
+event_type,- Physical attack,2
+event_type,- Weather or natural disaster - Other,2
+event_type,Physical attack; Vandalism,2
+event_type,Fuel supply emergency; Weather or natural disaster,2
+event_type,Physical Attack;   - Other,2
+event_type,Generator loss or failure; Transmission equipment failure; Weather or natural disaster,2
+event_type,Physical attack; Transmission equipment failure,2
+event_type,Physical Attack;   - Other; Vandalism; Suspicious activity;   - Other,2
+event_type,Generator loss or failure; Transmission equipment failure,1
+event_type,Unknown; Physical attack,1
+event_type,- Physical attack - Vandalism - Theft - Suspicious activity,1
+event_type,- Physical attack - Generator loss or failure,1
+event_type,- Suspicious activity - Transmission equipment failure,1
+event_type,- Fuel supply emergency,1
+event_type,- Cyber event (information technology),1
+event_type,- Theft - Other,1
+event_type,- Theft - Suspicious activity,1
+event_type,- Unknown - Vandalism,1
+event_type,Sever Weather,1
+event_type,Weather or natural disaster - Other,1
+event_type,- Physical attack - Other,1
+event_type,- Vandalism - Theft - Suspicious activity - Other,1
+event_type,Threat of physical attack; Vandalism; Suspicious activity,1
+event_type,Physical attack; Fuel supply emergency,1
+event_type,Physical attack; Vandalism; Other,1
+event_type,Vandalism; Other,1
+event_type,Unknown; Other,1
+event_type,Vandalism; Theft; Other,1
+event_type,Physical attack; Cyber event (information technology); Cyber event (operational technology); Other,1
+event_type,Physical attack; Cyber event (information technology),1
+event_type,Unknown; Generator loss or failure,1
+event_type,Cyber event (operational technology); Operator action(s),1
+event_type,Physical attack; Suspicious activity; Cyber event (information technology); Cyber event (operational technology),1
+event_type,Unknown; Weather or natural disaster,1
+event_type,Physical attack; Vandalism; Suspicious activity,1
+event_type,Unknown; Cyber event (information technology); Cyber event (operational technology),1
+event_type,Vandalism; Suspicious activity,1
+event_type,Physical attack; Theft; Suspicious activity; Cyber event (operational technology),1
+event_type,Operator action(s); Additional Information/Comments (limit 250 characters):,1
+event_type,Threat of physical attack; Suspicious activity;   - Surveillance;   - Other,1
+event_type,Physical Attack; Theft,1
+event_type,Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.; Transmission equipment failure (not including substation or switchyard),1
+event_type,Threat of physical attack; Vandalism; Theft; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,"Fuel supply emergencies, interruption, or deficiency; Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.",1
+event_type,Physical Attack;   - Explosive device; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack; Vandalism; Theft,1
+event_type,Suspicious activity;   - Surveillance,1
+event_type,Vandalism; Suspicious activity; Additional Information/Comments (limit 250 characters):,1
+event_type,Suspicious activity;   - Surveillance;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Suspicious activity; Other,1
+event_type,Unknown; Suspicious activity,1
+event_type,Unknown; Cyber event (operational technology),1
+event_type,Physical attack; Vandalism; Generator loss or failure,1
+event_type,Physical attack; Suspicious activity,1
+event_type,Physical attack; Cyber event (operational technology); Failure at high voltage substation or switchyard,1
+event_type,Cyber event (operational technology); Generator loss or failure,1
+event_type,Physical attack; Vandalism; Cyber event (information technology); Cyber event (operational technology),1
+event_type,Physical Attack; Threat of physical attack; Vandalism; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack; Theft; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack; Vandalism; Theft; Additional Information/Comments (limit 250 characters):,1
+event_type,Suspicious activity;   - Surveillance; Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Unknown; Weather or natural disaster; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack;   - Ballistic; Threat of physical attack; Vandalism; Suspicious activity;   - Other,1
+event_type,Physical Attack;   - Arson;   - Explosive device; Threat of physical attack; Vandalism; Cyber event;   - Operational Technology,1
+event_type,Physical Attack; Vandalism,1
+event_type,Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.; Failure at high voltage substation or switchyard; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack; Vandalism; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack;   - Other; Vandalism; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Unknown; Transmission equipment failure (not including substation or switchyard),1
+event_type,Physical Attack;   - Other; Theft; Suspicious activity;   - Other,1
+event_type,Threat of physical attack; Suspicious activity;   - Other; Cyber event;   - Operational Technology,1
+event_type,Unknown; Cyber event;   - Operational Technology,1
+event_type,Threat of physical attack; Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS);   - Other,1
+event_type,Vandalism; Suspicious activity;   - Other; Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Failure at high voltage substation or switchyard; Weather or natural disaster,1
+event_type,Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS);   - Surveillance;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Unknown; Suspicious activity;   - Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS);   - Surveillance,1
+event_type,Failure at high voltage substation or switchyard; Operator action(s),1
+event_type,Suspicious activity;   - Surveillance; Cyber event;   - Information Technology;   - Operational Technology; Other; Additional Information/Comments (limit 250 characters):,1
+event_type,Unknown; Physical Attack,1
+event_type,Suspicious activity;   - Other,1
+event_type,Physical Attack;   - Explosive device; Threat of physical attack; Vandalism; Suspicious activity;   - Other,1
+event_type,Physical Attack;   - Ballistic; Threat of physical attack; Suspicious activity;   - Other,1
+event_type,Physical Attack; Vandalism; Suspicious activity; Additional Information/Comments (limit 250 characters):,1
+event_type,"Threat of physical attack; Suspicious activity;   - Other; Fuel supply emergencies, interruption, or deficiency; Additional Information/Comments (limit 250 characters):",1
+event_type,Suspicious activity;   - Trespassing or non-destructive intrusion; Cyber event;   - Operational Technology,1
+event_type,Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.; Transmission equipment failure (not including substation or switchyard); Failure at high voltage substation or switchyard,1
+event_type,Physical Attack; Cyber event;   - Operational Technology,1
+event_type,Physical Attack;   - Other; Threat of physical attack; Suspicious activity;   - Other; Other; Additional Information/Comments (limit 250 characters):,1
+event_type,"Fuel supply emergencies, interruption, or deficiency; Other",1
+event_type,Physical Attack;   - Ballistic;   - Explosive device; Vandalism; Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS);   - Other; Generator loss or failure not due to fuel supply interruption or deficiency or transmission failure.; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack;   - Other; Vandalism,1
+event_type,Cyber event;   - Information Technology; Additional Information/Comments (limit 250 characters):,1
+event_type,Physical Attack;   - Ballistic;   - Arson;   - Explosive device,1
+event_type,Physical Attack;   - Explosive device,1
+event_type,Physical Attack; Threat of physical attack; Vandalism; Suspicious activity;   - Other; Failure at high voltage substation or switchyard; Additional Information/Comments (limit 250 characters):,1
+event_type,Suspicious activity;   - Aircraft or Unmanned Aerial System (UAS);   - Other,1
+event_type,Vandalism; Theft; Suspicious activity;   - Trespassing or non-destructive intrusion,1
+event_type,Physical Attack; Theft; Suspicious activity;   - Other,1
+event_type,Theft; Suspicious activity;   - Other,1
+event_type,Cyber event;   - Information Technology;   - Operational Technology; Additional Information/Comments (limit 250 characters):,1
+nerc_region,<NA>,1057
+nerc_region,WECC,417
+nerc_region,SERC,301
+nerc_region,TRE,215
+nerc_region,RF,208
+nerc_region,NPCC,133
+nerc_region,MRO,115
+nerc_region,SPP RE,16
+nerc_region,SERC/RF,14
+nerc_region,MRO/RF,12
+nerc_region,RE,10
+nerc_region,RF/SERC,9
+nerc_region,FRCC,8
+nerc_region,SERC/MRO,7
+nerc_region,TRE/SERC,5
+nerc_region,MRO/SERC,5
+nerc_region,Texas RE,4
+nerc_region,WECC/MRO,3
+nerc_region,"SERC,MRO",2
+nerc_region,TRE/WECC,2
+nerc_region,RF/MRO,2
+nerc_region,TRE/SERC/WECC,1
+nerc_region,WECC/SERC,1
+nerc_region,RE ,1
+nerc_region,RF ,1
+nerc_region,SERC / RF,1
+nerc_region,MRO / RF,1
+nerc_region,WECC ,1
+nerc_region,"RE,WECC",1
+nerc_region,"TRE,WECC",1
+nerc_region,MRO/SERC/RE,1
+nerc_region,MPCC,1
